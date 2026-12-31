@@ -6,8 +6,10 @@
 
 I'm a full-stack engineer and co-founder of [OpenVAV](https://openvav.vercel.app/) in Nashik, India.
 
+I study computer engineering at KBT, balancing coursework with client projects, hackathons, and technical competitions.
+
 <a name="selected-work"></a>
-I work with clients to figure out what to build, then design, develop, and deploy the software. I also manage OpenVAV’s social media.
+I work with clients to define the problem, then design, build, and deploy the software with my team. I build interactive 3D features and use AI for prototyping and testing. I also manage our GitHub repositories and social media.
 
 See my [full portfolio](https://adityatadge31.github.io/) for projects and case studies.
 
@@ -15,7 +17,13 @@ See my [full portfolio](https://adityatadge31.github.io/) for projects and case 
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-292C33?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-A74320?style=flat-square&logo=openjdk&logoColor=white)<br>
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![FastAPI](https://img.shields.io/badge/FastAPI-007E72?style=flat-square&logo=fastapi&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169A1?style=flat-square&logo=postgresql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-075985?style=flat-square&logo=sqlite&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-086DD7?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-24292F?style=flat-square&logo=github&logoColor=white)
