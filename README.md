@@ -9,9 +9,9 @@ I'm a full-stack engineer and co-founder of [OpenVAV](https://openvav.vercel.app
 I study computer engineering at KBT, balancing coursework with client projects, hackathons, and technical competitions.
 
 <a name="selected-work"></a>
-I work with clients to define the problem, then design, build, and deploy the software with my team. I build interactive 3D features and use AI for prototyping and testing. I also manage our GitHub repositories and social media.
+At OpenVAV, I handle client relationships, project planning, budgets, and delivery. My technical work spans full-stack development, interactive 3D experiences, workflow automation, and AI deployment. I also manage our digital presence and social media strategy.
 
-See my [full portfolio](https://adityatadge31.github.io/) for projects and case studies.
+See my [entire portfolio](https://adityatadge31.github.io/) for projects and case studies.
 
 **My tech stack**
 
